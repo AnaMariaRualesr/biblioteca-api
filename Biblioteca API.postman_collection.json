@@ -1,0 +1,410 @@
+{
+  "info": {
+    "_postman_id": "d6631cae-151a-479a-ba3d-b3b3e29ff57a",
+    "name": "Biblioteca API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53798751",
+    "_collection_link": "https://go.postman.co/collection/53798751-d6631cae-151a-479a-ba3d-b3b3e29ff57a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Crear Libro",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"isbn\": \"978-0-13-468599-1\",\r\n  \"titulo\": \"Clean Code\",\r\n  \"autor\": \"Robert C. Martin\",\r\n  \"anioPublicacion\": 2008,\r\n  \"categoria\": \"Programación\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/libros",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "libros"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Libros",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/libros",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "libros"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar Libro",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/libros/6a0d1f9569dcecfc075bf524",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "libros",
+            "6a0d1f9569dcecfc075bf524"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar Libro",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"isbn\": \"978-0-13-468599-1\",\r\n    \"titulo\": \"Clean Code: A Handbook of Agile Software Craftsmanship\",\r\n    \"autor\": \"Robert C. Martin\",\r\n    \"anioPublicacion\": 2008,\r\n    \"categoria\": \"Ingeniería de Software\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/libros/6a0d1f9569dcecfc075bf524",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "libros",
+            "6a0d1f9569dcecfc075bf524"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar Libro",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/libros/6a0d1f9569dcecfc075bf524",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "libros",
+            "6a0d1f9569dcecfc075bf524"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Usuario",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Ana María\",\r\n    \"correo\": \"ana.maria@universidad.edu.co\",\r\n    \"tipoUsuario\": \"Estudiante\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/usuarios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usuarios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Usuarios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/usuarios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usuarios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar Usuario",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/usuarios/6a0d2706d58f909dfe3b1e60",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usuarios",
+            "6a0d2706d58f909dfe3b1e60"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar Usuario",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"María González\",\r\n    \"correo\": \"maria.gonzalez@universidad.edu.co\",\r\n    \"tipoUsuario\": \"Profesor\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/usuarios/6a0d2706d58f909dfe3b1e60",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usuarios",
+            "6a0d2706d58f909dfe3b1e60"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar Usuario",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/usuarios/6a0d2706d58f909dfe3b1e60",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "usuarios",
+            "6a0d2706d58f909dfe3b1e60"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Ejemplar",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"codigoEjemplar\": \"EJ-001\",\r\n    \"estado\": \"DISPONIBLE\",\r\n    \"ubicacion\": \"Estante A-1\",\r\n    \"libroId\": \"LIBRO-001\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/ejemplares",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ejemplares"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Ejemplares",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/ejemplares",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ejemplares"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar Ejemplar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/ejemplares/6a0d2f1696271202594b2969",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ejemplares",
+            "6a0d2f1696271202594b2969"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar Ejemplar",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"codigoEjemplar\": \"EJ-001\",\r\n    \"estado\": \"DISPONIBLE\",\r\n    \"ubicacion\": \"Estante B-2\",\r\n    \"libroId\": \"LIBRO-001\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/ejemplares/6a0d2f1696271202594b2969",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ejemplares",
+            "6a0d2f1696271202594b2969"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar Ejemplar",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"codigoEjemplar\": \"EJ-001\",\r\n    \"estado\": \"DISPONIBLE\",\r\n    \"ubicacion\": \"Estante B-2\",\r\n    \"libroId\": \"LIBRO-001\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/ejemplares/6a0d2f1696271202594b2969",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ejemplares",
+            "6a0d2f1696271202594b2969"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Prestamo",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Prestamos",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar Prestamo",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar Devolucion",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
